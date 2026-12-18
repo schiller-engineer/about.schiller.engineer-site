@@ -1,6 +1,6 @@
 # _˃ whoami
 
-## ....hhmmmm.....
+## .....hhmmmm.....
 
 My name is Sascha and I’m someone who enjoys looking behind the scenes, understanding how things fit together, and developing workable solutions to complex technical challenges.
 
